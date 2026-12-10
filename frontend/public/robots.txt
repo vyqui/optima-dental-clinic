@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://optimadentalclinic.com/sitemap.xml
